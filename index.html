@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document</title>
+
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    
+
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    
+
+    <script src="../app.js"></script>
+
+</head>
+
+<body class="container-fluid" onload="bodyload()">
+
+    <header class="p-2 d-flex justify-content-between mt-2 bg-light">
+
+        <div class="fs-3 fw-bold">Shopping.</div>
+
+        <div>
+
+            <div class="input-group" style="width:400px">
+
+                <input type="text" id="txtSearch" onkeyup="SearchKeyUp()" placeholder="Search fakestore  categories" class="form-control">
+
+                <button onclick="SearchClick()" class="bi btn btn-warning bi-search"></button>
+
+            </div>
+
+        </div>
+
+        <div>
+
+            <button onclick="ShowCartClick()" data-bs-target="#cart" data-bs-toggle="offcanvas" class="btn btn-warning bi bi-cart4 position-relative">
+
+                <span id="lblCount" class="badge bg-danger rounded rounded-circle text-white position-absolute"></span>
+
+            </button>
+
+            <div class="offcanvas offcanvas-end" id="cart">
+
+                <div class="offcanvas-header">
+
+                    <h3>Your Cart Items</h3>
+
+                    <button class="btn btn-close" data-bs-dismiss="offcanvas"></button>
+
+                </div>
+
+                <div class="offcanvas-body">
+
+                    <table class="table table-hover">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Title</th>
+
+                                <th>Preview</th>
+
+                                <th>Price</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+
+
+                        </tbody>
+
+                        <tfoot>
+
+                            <td align="right" colspan="3" id="lblTotal"></td>
+
+                        </tfoot>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <section class="row">
+
+        <nav class="col-2">
+
+            <div class="my-3">
+
+                <label class="fw-bold form-label">Select Category</label>
+
+                <div>
+
+                    <select onchange="CategoryChange()" id="lstCategories" class="form-select">
+
+
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <main class="col-10 d-flex flex-wrap flex-row overflow-auto" style="height:550px">
+
+
+
+        </main>
+
+    </section>
+
+</body>
+
+</html>
